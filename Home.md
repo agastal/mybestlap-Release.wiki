@@ -30,6 +30,10 @@ setup.
 
 Download: [latest release / ultima versione](https://github.com/agastal/mybestlap-Release/releases/latest).
 
+mybestlap is free. If it helps you find a faster setup, you can [buy me a coffee](https://www.paypal.com/paypalme/agastalink).
+
+mybestlap è gratis. Se ti aiuta a trovare un setup più veloce, puoi [offrirmi un caffè](https://www.paypal.com/paypalme/agastalink).
+
 *Unofficial community project, not affiliated with Assetto Corsa EVO, Kunos Simulazioni or 505
 Games. / Progetto amatoriale non ufficiale, non affiliato con Assetto Corsa EVO, Kunos
 Simulazioni o 505 Games.*
