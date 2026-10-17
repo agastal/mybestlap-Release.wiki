@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/agastal/mybestlap-Release/main/media/icon.png" width="96" align="right" alt="">
+
 # mybestlap
 
 mybestlap is an overlay for Assetto Corsa EVO: while you drive it shows how the setup in use is
