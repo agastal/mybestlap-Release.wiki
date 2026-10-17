@@ -22,4 +22,4 @@
 
 [Download](https://github.com/agastal/mybestlap-Release/releases/latest)
 
-[Donate / Dona](https://www.paypal.com/paypalme/agastalink)
+[Donate / Dona](https://paypal.me/agastalink)
